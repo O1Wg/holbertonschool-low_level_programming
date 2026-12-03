@@ -3,10 +3,10 @@
 void tortoise_speaks(void) __attribute__((constructor));
 
 /**
- * tortoise_speaks - the tortoise gets the last word before main starts
+ * tortoise_speaks - prints a message before main is executed
  */
-void tortoise_speaks(void) 
+void tortoise_speaks(void)
 {
-	printf("You're beat! and yet, you must allow, \n"
-			"I bore my house upon my back!\n");
+    printf("You're beat! and yet, you must allow,\n");
+    printf("I bore my house upon my back!\n");
 }

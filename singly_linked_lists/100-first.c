@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void tortoise_speaks(void) __attribute__((constuctor));
+void tortoise_speaks(void) __attribute__((constructor));
 
 /**
  * tortoise_speaks - the tortoise gets the last word before main starts

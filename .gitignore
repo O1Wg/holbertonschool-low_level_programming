@@ -17,3 +17,6 @@ a.out
 *.swp
 *.swo
 *~
+
+!doubly_linked_lists/100-password
+!doubly_linked_lists/102-result

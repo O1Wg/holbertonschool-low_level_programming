@@ -1,13 +1,13 @@
 #include "main.h"
 
 /**
- * sqrt_helper - looks for the natural square root of n, starting at guess
+ * sqrt_helper - finds the natural square root of n, starting at guess
  * @n: number to find the square root of
- * @guess: current candidate for the square root
+ * @guess: current candidate root
  *
  * Return: the natural square root of n, or -1 if there is none
  */
-static int sqrt_helper(int n, int guess)
+int sqrt_helper(int n, int guess)
 {
 	if (guess > n / guess)
 		return (-1);
